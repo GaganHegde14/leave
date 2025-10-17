@@ -1,0 +1,297 @@
+.hr-header-container {
+  padding-left: 10px;
+  padding-right: 32px;
+  background-color: #fff;
+  min-width: 1446px;
+  width: 100%;
+  margin-top: 60px;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.breadcrumb {
+  color: #202224;
+  font-size: 12px;
+  margin-bottom: 10px;
+  margin-left: 24px !important;
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.initiate-text {
+  color: gray;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.clock-icon {
+  color: #00b0ff;
+}
+
+.employee-grid {
+  margin-top: 20px;
+}
+
+.employee-section {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-left: 24px;
+}
+
+/* Add left margin only for the employee details block */
+.employee-details {
+  margin-left: 15px;
+}
+
+.divider {
+  margin-left: 20px !important;
+  margin-right: 20px !important;
+  border-color: #e0e0e0;
+}
+
+.required-info-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 24px 0 8px 0;
+  margin-left: 12px;
+  /* left margin for Required Information */
+}
+
+.employee-details {
+  display: flex;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.employee-info {
+  margin: 15px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  /* border-radius: 50%; */
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Main container for the header row --- */
+.balance-overview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px;
+}
+
+.balance-overview-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.balance-overview-title h2 {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  color: #202224;
+}
+
+.Leave-Clip-icon {
+  width: 24px;
+  height: 24px;
+  margin-left: 10px;
+}
+.Leave-info-icon {
+  width: 18px;
+  height: 18px;
+  color: #9ca3af;
+}
+
+.financial-year-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+  border-radius: 6px;
+  border: 1px solid #e8e7e3;
+  padding: 5px 10px;
+  margin-left: 24px;
+}
+
+.financial-year-label {
+  color: #202224;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.radio-group-horizontal {
+  display: flex;
+  gap: 10px;
+}
+
+/* --- Base Styling for the Label --- */
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 18px;
+  font-family: sans-serif;
+  color: #6e6e6e;
+  font-size: 14px;
+}
+
+/* --- Hide the Actual Radio Button --- */
+.radio-label input[type="radio"] {
+  display: none;
+}
+
+.radio-text {
+  position: relative;
+  padding-left: 28px; /* Make space for the custom radio button */
+  transition: color 0.2s ease-in-out;
+}
+
+.radio-text::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  border: 2px solid #a9a8aa;
+  border-radius: 50%;
+  background-color: #fff;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.radio-text::after {
+  content: "";
+  position: absolute;
+  left: 5px; /* Position inside the outer circle */
+  top: 50%;
+  transform: translateY(-50%) scale(0); /* Hidden by default */
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #38aee0; /* Color of the dot */
+  transition: transform 0.2s ease-in-out;
+}
+
+.radio-label input[type="radio"]:checked + .radio-text::before {
+  border-color: #38aee0;
+}
+
+.radio-label input[type="radio"]:checked + .radio-text::after {
+  transform: translateY(-50%) scale(1);
+}
+
+.radio-label input[type="radio"]:checked + .radio-text {
+  color: #202224;
+  font-weight: bold;
+}
+
+.leave-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  min-width: 1392px;
+  height: 84px;
+  width: 100%;
+}
+.card {
+  border-radius: 10px;
+  width: 186px;
+  height: 84px;
+
+  gap: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: start;
+}
+
+.card-arrow {
+  position: absolute;
+
+  top: 50%;
+  right: -12px;
+
+  transform: translateY(-50%);
+
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+.card-title {
+  font-size: 14px;
+  font-weight: 400;
+  color: #4b5563;
+  text-align: start;
+}
+
+.card-days {
+  font-size: 16px;
+  font-weight: 700;
+  color: #202224;
+}
+
+.cl {
+  background: #eff6ff;
+  margin-left: 20px;
+  color: #eff6ff;
+}
+
+.sl {
+  background: #faf5ff;
+  /* lavender */
+  color: #faf5ff;
+}
+
+.pl {
+  background: #f0fdf4;
+  /* peach */
+  color: #f0fdf4;
+}
+
+.wfh {
+  background: #fefce8;
+  /* mint green */
+  color: #fefce8;
+}
+
+.long-sl {
+  background: #fdf2f8;
+  /* purple tint */
+  color: #fdf2f8;
+}
+
+.extra-sl {
+  background: #eef2ff;
+  /* aqua */
+  color: #eef2ff;
+}
+
+.maternity {
+  background: #f0fdf4;
+  color: #f0fdf4;
+}
